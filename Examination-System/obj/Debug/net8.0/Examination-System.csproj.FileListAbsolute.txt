@@ -1,0 +1,14 @@
+D:\Examination-System\Examination-System\Examination-System\bin\Debug\net8.0\Examination-System.exe
+D:\Examination-System\Examination-System\Examination-System\bin\Debug\net8.0\Examination-System.deps.json
+D:\Examination-System\Examination-System\Examination-System\bin\Debug\net8.0\Examination-System.runtimeconfig.json
+D:\Examination-System\Examination-System\Examination-System\bin\Debug\net8.0\Examination-System.dll
+D:\Examination-System\Examination-System\Examination-System\bin\Debug\net8.0\Examination-System.pdb
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.AssemblyInfoInputs.cache
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.AssemblyInfo.cs
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.csproj.CoreCompileInputs.cache
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.dll
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\refint\Examination-System.dll
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.pdb
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\Examination-System.genruntimeconfig.cache
+D:\Examination-System\Examination-System\Examination-System\obj\Debug\net8.0\ref\Examination-System.dll

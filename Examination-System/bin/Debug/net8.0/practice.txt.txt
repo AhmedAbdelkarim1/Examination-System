@@ -1,0 +1,88 @@
+[True/False] 5 marks
+3 is bigger than 4?
+
+1- true
+2- false
+----------
+[Choose One] 5 marks
+What is the result of 4 * 4?
+
+1. 10
+2. 16
+3. 5
+
+----------
+[Choose All] 5 marks
+What even numbers?
+
+1. 2
+2. 5
+3. 6
+
+----------
+[True/False] 5 marks
+3 is bigger than 4?
+
+1- true
+2- false
+----------
+[Choose One] 5 marks
+What is the result of 4 * 4?
+
+1. 10
+2. 16
+3. 5
+
+----------
+[Choose All] 5 marks
+What even numbers?
+
+1. 2
+2. 5
+3. 6
+
+----------
+[True/False] 5 marks
+3 is bigger than 4?
+
+1- true
+2- false
+----------
+[Choose One] 5 marks
+What is the result of 4 * 4?
+
+1. 10
+2. 16
+3. 5
+
+----------
+[Choose All] 5 marks
+What even numbers?
+
+1. 2
+2. 5
+3. 6
+
+----------
+[True/False] 5 marks
+3 is bigger than 4?
+
+1- true
+2- false
+----------
+[Choose One] 5 marks
+What is the result of 4 * 4?
+
+1. 10
+2. 16
+3. 5
+
+----------
+[Choose All] 5 marks
+What even numbers?
+
+1. 2
+2. 5
+3. 6
+
+----------
